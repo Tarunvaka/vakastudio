@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://kizwpoqjyspudchyryya.supabase.co; font-src 'self'; connect-src https://kizwpoqjyspudchyryya.supabase.co; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Support · Bowt</title>
+  <meta name="description" content="Answers to common questions about Bowt, and how to contact us.">
+  <link rel="icon" href="/bowt/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/bowt/assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/bowt/apple-touch-icon.png">
+  <link rel="stylesheet" href="/bowt/assets/site.css">
+  <script type="module" src="/bowt/assets/site.js"></script>
+</head>
+<body data-page="support">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="/bowt/" aria-label="Bowt home"><img src="/bowt/assets/icon.svg" alt="" width="32" height="32"><span class="wordmark">bowt</span></a>
+    <span class="spacer"></span>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/bowt/support/" aria-current="page">Support</a>
+      <a class="button button-primary button-small hide-android" href="https://apps.apple.com/app/bowt/id6835250888" data-app-store>Download on the App Store</a>
+    </nav>
+  </header>
+
+  <main id="main" class="page page-main" tabindex="-1">
+    <div class="page-head">
+      <h1 class="display-h2">Support</h1>
+      <p class="lede">Answers first. If yours isn't here, write to us.</p>
+    </div>
+    <div class="page-grid">
+      <section aria-labelledby="faq-title">
+        <h2 id="faq-title" class="mono-label faq-label">Common questions</h2>
+        <div class="accordion">
+          <details>
+            <summary><span>My gym isn't listed.</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>Request it in the app: when you choose your gym, during setup, or in Profile, then Settings, then Home gym, tap My gym isn't listed. Give its name and place its pin. We'll review it within 2 days, and sessions there count once it's approved.</p>
+          </details>
+          <details>
+            <summary><span>I didn't get my result on Monday.</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>Open Bowt and pull down on Today to refresh. If your week is still missing, write to us.</p>
+          </details>
+          <details>
+            <summary><span>How do I cancel Bowt Pro?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>Open Settings in the app, then Bowt Pro, then Manage in App Store. Deleting your account doesn't cancel Pro. Cancel it in the App Store first.</p>
+          </details>
+          <details>
+            <summary><span>How do I delete my account?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>In the app: open Profile, then Settings. Under Account, choose Delete account, type DELETE and confirm. Without the app: use the <a href="/bowt/delete-account/">Delete account page</a>. This can't be undone. It takes up to 30 days.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="panel form-card" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p class="body">Email us at <span data-support-email><a href="mailto:support@vakastudio.com">support@vakastudio.com</a></span></p>
+        <noscript><p class="body">The form needs JavaScript. Email us instead.</p></noscript>
+
+        <form class="form" data-form="support" novalidate>
+          <fieldset>
+            <div class="field">
+              <label for="support-name">Name</label>
+              <input id="support-name" name="name" data-field="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="support-name-error">
+              <p class="error" id="support-name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="support-email">Email</label>
+              <input id="support-email" name="email" data-field="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="support-email-error">
+              <p class="error" id="support-email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="support-message">Message</label>
+              <textarea id="support-message" name="message" data-field="message" maxlength="1000" required aria-describedby="support-message-hint support-message-error"></textarea>
+              <p class="hint" id="support-message-hint">Up to 1,000 characters. Please don't include passwords or payment details.</p>
+              <p class="error" id="support-message-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="support-username">Username (optional)</label>
+              <input id="support-username" name="username" data-field="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="20" aria-describedby="support-username-error">
+              <p class="error" id="support-username-error" aria-live="polite"></p>
+            </div>
+          </fieldset>
+          <div class="honeypot" aria-hidden="true">
+            <label for="support-website">Leave this empty</label>
+            <input id="support-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="form-status" role="status" tabindex="-1"></p>
+          <div class="submit-row">
+            <button class="button button-primary button-block" type="submit"><span class="spinner" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span><span class="label">Send message</span></button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="/bowt/" aria-label="Bowt home">bowt</a>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="/bowt/support/" aria-current="page">Support</a></li>
+        <li><a href="/bowt/privacy/">Privacy</a></li>
+        <li><a href="/bowt/terms/">Terms</a></li>
+        <li><a href="/bowt/delete-account/">Delete account</a></li>
+      </ul>
+    </nav>
+    <p class="fineprint">© 2026 Bowt. No tracking cookies. Bowt does not give medical or coaching advice.</p>
+  </footer>
+</body>
+</html>

@@ -9,3 +9,26 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+# ---- Bowt (vakastudio.com/bowt) ----
+# Built from the bowt repository by scripts/fill-site.ts (web/README.md, Publishing); replace this block when it is rebuilt.
+# The parent site's own security headers apply to /* too; detach them here so the policies never stack.
+/bowt/*
+  ! Content-Security-Policy
+  ! X-Frame-Options
+  ! X-Content-Type-Options
+  ! Referrer-Policy
+  ! Permissions-Policy
+  ! Strict-Transport-Security
+  ! Cross-Origin-Opener-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://kizwpoqjyspudchyryya.supabase.co; font-src 'self'; connect-src https://kizwpoqjyspudchyryya.supabase.co; form-action 'none'; base-uri 'none'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+  Cross-Origin-Opener-Policy: same-origin
+
+# Apple fetches this with no redirect and needs JSON (web/README.md, Publishing rule 4).
+/bowt/.well-known/apple-app-site-association
+  Content-Type: application/json

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://kizwpoqjyspudchyryya.supabase.co; font-src 'self'; connect-src https://kizwpoqjyspudchyryya.supabase.co; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <title>You're invited to Bowt</title>
+  <meta name="description" content="An invite to Bowt, weekly gym duels on iPhone.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bowt">
+  <meta property="og:title" content="You're invited to Bowt">
+  <meta property="og:description" content="Weekly gym duels on iPhone. Open the link to see your invite.">
+  <meta property="og:image" content="https://vakastudio.com/bowt/assets/og-image.png">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="The Bowt app icon">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/bowt/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/bowt/assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/bowt/apple-touch-icon.png">
+  <link rel="stylesheet" href="/bowt/assets/site.css">
+  <script type="module" src="/bowt/assets/site.js"></script>
+</head>
+<body data-page="invite">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="/bowt/" aria-label="Bowt home"><img src="/bowt/assets/icon.svg" alt="" width="32" height="32"><span class="wordmark">bowt</span></a>
+    <span class="spacer"></span>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/bowt/support/">Support</a>
+      <a class="button button-primary button-small hide-android" href="https://apps.apple.com/app/bowt/id6835250888" data-app-store>Download on the App Store</a>
+    </nav>
+  </header>
+
+  <main id="main" class="invite" tabindex="-1">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="bout" role="img" aria-label="An invite to Bowt" data-invite-card>
+      <div class="field-red"></div>
+      <span class="bout-word">bowt</span>
+      <span class="ic-kind mono-s">INVITE</span>
+      <span class="disc ic-seat">?</span>
+      <span class="ic-seat-l mono-s">YOUR SEAT</span>
+      <span class="ic-seat-v bout-big">Open</span>
+      <span class="ic-line bout-lifts">EVERY WEEK IS A BOUT.</span>
+      <span class="ic-from r14 mono-s chalk-ink">FROM</span>
+      <span class="disc ic-avatar unknown" data-avatar-disc><span data-initial>?</span><img data-avatar alt="" width="60" height="60" hidden></span>
+      <span class="ic-name" data-inviter-name></span>
+      <span class="ic-stamp stamp" data-invite-stamp>Invited</span>
+      <span class="bout-shine"></span>
+    </div>
+
+    <div data-invite="generic">
+      <h1 class="display-h2">You're invited to Bowt</h1>
+      <p class="lede">Open this link on an iPhone with Bowt installed to see the invite. No Bowt yet? Get it from the App Store, then open the link again.</p>
+      <a class="button button-primary" href="https://apps.apple.com/app/bowt/id6835250888" data-app-store>Download on the App Store</a>
+    </div>
+
+    <div data-invite="valid" hidden>
+      <h1 class="display-h2" data-inviter>You're invited to Bowt</h1>
+      <div class="invite-actions only-ios">
+        <a class="button button-primary" data-open-app href="/bowt/">Open Bowt</a>
+        <a class="button button-secondary" href="https://apps.apple.com/app/bowt/id6835250888" data-app-store>Download on the App Store</a>
+        <span class="callout">Then open this link again.</span>
+      </div>
+      <div class="qr-block only-desktop">
+        <div class="qr" data-qr></div>
+        <span class="body-l">Scan with your iPhone.</span>
+      </div>
+      <p class="note note-android only-android" role="note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>Bowt is on iPhone for now.</p>
+    </div>
+
+    <div data-invite="expired" hidden>
+      <h1 class="display-h2">This invite has expired.</h1>
+      <p class="lede">Ask for a new one.</p>
+      <a class="button button-secondary" href="/bowt/">Go home</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="/bowt/" aria-label="Bowt home">bowt</a>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="/bowt/support/">Support</a></li>
+        <li><a href="/bowt/privacy/">Privacy</a></li>
+        <li><a href="/bowt/terms/">Terms</a></li>
+        <li><a href="/bowt/delete-account/">Delete account</a></li>
+      </ul>
+    </nav>
+    <p class="fineprint">© 2026 Bowt. No tracking cookies. Bowt does not give medical or coaching advice.</p>
+  </footer>
+</body>
+</html>

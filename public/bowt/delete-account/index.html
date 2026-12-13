@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://kizwpoqjyspudchyryya.supabase.co; font-src 'self'; connect-src https://kizwpoqjyspudchyryya.supabase.co; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Delete your account · Bowt</title>
+  <meta name="description" content="How to delete your Bowt account and data, with or without the app.">
+  <link rel="icon" href="/bowt/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/bowt/assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/bowt/apple-touch-icon.png">
+  <link rel="stylesheet" href="/bowt/assets/site.css">
+  <script type="module" src="/bowt/assets/site.js"></script>
+</head>
+<body data-page="delete-account">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="logo" href="/bowt/" aria-label="Bowt home"><img src="/bowt/assets/icon.svg" alt="" width="32" height="32"><span class="wordmark">bowt</span></a>
+    <span class="spacer"></span>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/bowt/support/">Support</a>
+      <a class="button button-primary button-small hide-android" href="https://apps.apple.com/app/bowt/id6835250888" data-app-store>Download on the App Store</a>
+    </nav>
+  </header>
+
+  <main id="main" class="page page-main" tabindex="-1">
+    <div class="page-head">
+      <h1 class="display-h2">Delete account</h1>
+      <p class="lede">How to delete an account and data, with or without the app.</p>
+    </div>
+    <div class="page-grid">
+      <div class="stack-32">
+        <section class="stack-16" aria-labelledby="in-app-title">
+          <h2 id="in-app-title" class="headline">In the app</h2>
+          <ol class="steps-list">
+            <li>Open Profile, then Settings.</li>
+            <li>Under Account, choose Delete account.</li>
+            <li>Type DELETE to confirm.</li>
+            <li>Tap Delete my account, then confirm.</li>
+          </ol>
+        </section>
+        <section class="stack-12 facts" aria-labelledby="what-title">
+          <h2 id="what-title" class="mono-label">What is deleted</h2>
+          <ul class="deleted-list">
+            <li>Your sign-in identity, profile and photo.</li>
+            <li>Your training data, body weight and measurements.</li>
+            <li>Your devices, friends and invites.</li>
+          </ul>
+          <h2 class="mono-label mt">What remains</h2>
+          <p class="body">Past duels show "deleted user" so other people's histories stay correct.</p>
+          <p class="body">Duels you are in this week count as a no-show.</p>
+          <p class="body-l mt">This can't be undone. It takes up to 30 days.</p>
+        </section>
+        <p class="note" role="note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Deleting your account doesn't cancel Pro. Cancel it in the App Store first.</span></p>
+      </div>
+
+      <section class="panel form-card" aria-labelledby="request-title">
+        <h2 id="request-title">Without the app</h2>
+        <noscript><p class="body">The form needs JavaScript.</p></noscript>
+
+        <form class="form" data-form="deletion" novalidate>
+          <p class="body intro">Enter the email on your Bowt account. We'll send the next step there.</p>
+          <fieldset>
+            <div class="field">
+              <label for="deletion-email">Email</label>
+              <input id="deletion-email" name="email" data-field="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="deletion-email-hint deletion-email-error">
+              <p class="hint" id="deletion-email-hint">Hid your email when you signed in with Apple? Enter the address Apple made for Bowt (it ends in privaterelay.appleid.com), or add your username.</p>
+              <p class="error" id="deletion-email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="deletion-username">Username (optional)</label>
+              <input id="deletion-username" name="username" data-field="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="20" aria-describedby="deletion-username-error">
+              <p class="error" id="deletion-username-error" aria-live="polite"></p>
+            </div>
+          </fieldset>
+          <div class="honeypot" aria-hidden="true">
+            <label for="deletion-website">Leave this empty</label>
+            <input id="deletion-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="form-status" role="status" tabindex="-1"></p>
+          <div class="submit-row">
+            <button class="button button-primary button-block" type="submit"><span class="spinner" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span><span class="label">Send request</span></button>
+          </div>
+        </form>
+        <p class="body">You can also email us at <span data-support-email><a href="mailto:support@vakastudio.com">support@vakastudio.com</a></span></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="/bowt/" aria-label="Bowt home">bowt</a>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="/bowt/support/">Support</a></li>
+        <li><a href="/bowt/privacy/">Privacy</a></li>
+        <li><a href="/bowt/terms/">Terms</a></li>
+        <li><a href="/bowt/delete-account/" aria-current="page">Delete account</a></li>
+      </ul>
+    </nav>
+    <p class="fineprint">© 2026 Bowt. No tracking cookies. Bowt does not give medical or coaching advice.</p>
+  </footer>
+</body>
+</html>
