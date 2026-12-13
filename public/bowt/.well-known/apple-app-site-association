@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "36LFY6NPY2.app.bowt.ios"
+        ],
+        "components": [
+          {
+            "/": "/i/*",
+            "comment": "Invite links only (S07-04, D9)"
+          }
+        ]
+      }
+    ]
+  }
+}
